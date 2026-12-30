@@ -16,7 +16,7 @@ A 6-degree-of-freedom robotic arm that mimics human arm motion. Each joint angle
 |---|---|---|
 | Arduino Nano | 1 | Nano as ADC Controller|
 | Potentiometer (10kΩ linear) | 6 | One per joint |
-| Servo motor (SG90 / MG996R) | 6 | MG996R for heavier joints |
+| Servo motor (MG90 / MG996R) | 6 | MG996R for heavier joints |
 | 5V–6V power supply (15A+) | 1 | Do NOT power servos from Arduino 5V |
 | Jumper wires | required |as connectors |
 | Breadboard / PCB | 1 | circuit frame|
