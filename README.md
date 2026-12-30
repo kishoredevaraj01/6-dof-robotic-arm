@@ -11,15 +11,16 @@ A 6-degree-of-freedom robotic arm that mimics human arm motion. Each joint angle
 - Modular code — easy to extend
 
 ## 🧰 Hardware Requirements
- Components 
 
- Arduino nano  | 1 | Nano for requirement of 6 analog pin
- Potentiometer (10kΩ linear) | 6 | One per joint 
- Servo motor (MG90 / MG996R) each 3 | 6 | MG996R for heavier joints 
- 5V–6V power supply (20A+) | 1 | Do NOT power servos from Arduino 5V 
- Jumper wires | — | |
- Breadboard / PCB | 1 | |
- Arm frame |
+| Component | Quantity | Notes |
+|---|---|---|
+| Arduino Uno / Mega / ESP32 | 1 | Uno is enough |
+| Potentiometer (10kΩ linear) | 6 | One per joint |
+| Servo motor (SG90 / MG996R) | 6 | MG996R for heavier joints |
+| 5V–6V power supply (2A+) | 1 | Do NOT power servos from Arduino 5V |
+| Jumper wires | — | |
+| Breadboard / PCB | 1 | |
+| Arm frame | 1 | 3D-printed / acrylic |
 
 ## 🔌 Wiring
 
@@ -60,7 +61,8 @@ Servo signal → Arduino pin, Servo VCC → external 5V–6V supply, Servo GND �
 2. Open `src/robotic_arm.ino` in Arduino IDE
 3. Select your board and port
 4. Upload the code
-5. Move the potentiometers — servos follow
+5. Open Serial Monitor (115200 baud)
+6. Move the potentiometers — servos follow
 
 ## 🐛 Troubleshooting
 
