@@ -18,7 +18,7 @@ A 6-degree-of-freedom robotic arm that mimics human arm motion. Each joint angle
 | Potentiometer (10kΩ linear) | 6 | One per joint |
 | Servo motor (MG90 / MG996R) | 6 | MG996R for heavier joints |
 | 5V–6V power supply (15A+) | 1 | Do NOT power servos from Arduino 5V |
-| Jumper wires | required |as connectors |
+| single standed wires |  needed |as per requirement|
 | Breadboard / PCB | 1 | circuit frame|
 | Arm frame | 1 | 3D-printed parts |
 
