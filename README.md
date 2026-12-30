@@ -2,7 +2,7 @@
 
 A 6-degree-of-freedom robotic arm that mimics human arm motion. Each joint angle is read from a potentiometer, and the motion is replicated by servos in real time.
 
-## ✨ Features
+##  Features
 
 - 6 independent joints (Base, Shoulder, Elbow, Wrist Pitch, Wrist Roll, Gripper)
 - Potentiometer-based angle sensing
@@ -10,19 +10,19 @@ A 6-degree-of-freedom robotic arm that mimics human arm motion. Each joint angle
 - Serial monitor debugging output
 - Modular code — easy to extend
 
-## 🧰 Hardware Requirements
+##  Hardware Requirements
 
 | Component | Quantity | Notes |
 |---|---|---|
-| Arduino Uno / Mega / ESP32 | 1 | Uno is enough |
+| Arduino Nano | 1 | Nano as ADC Controller|
 | Potentiometer (10kΩ linear) | 6 | One per joint |
 | Servo motor (SG90 / MG996R) | 6 | MG996R for heavier joints |
-| 5V–6V power supply (2A+) | 1 | Do NOT power servos from Arduino 5V |
-| Jumper wires | — | |
-| Breadboard / PCB | 1 | |
-| Arm frame | 1 | 3D-printed / acrylic |
+| 5V–6V power supply (15A+) | 1 | Do NOT power servos from Arduino 5V |
+| Jumper wires | required |as connectors |
+| Breadboard / PCB | 1 | circuit frame|
+| Arm frame | 1 | 3D-printed parts |
 
-## 🔌 Wiring
+##  Wiring
 
 ### Potentiometers → Arduino
 
@@ -50,7 +50,7 @@ Each potentiometer: VCC → 5V, GND → GND, Wiper → Analog pin.
 
 Servo signal → Arduino pin, Servo VCC → external 5V–6V supply, Servo GND → common GND.
 
-## 💻 Software
+##  Software
 
 - Arduino IDE
 - Servo.h library (built-in)
@@ -64,7 +64,7 @@ Servo signal → Arduino pin, Servo VCC → external 5V–6V supply, Servo GND �
 5. Open Serial Monitor (115200 baud)
 6. Move the potentiometers — servos follow
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 | Problem | Fix |
 |---|---|
@@ -73,6 +73,6 @@ Servo signal → Arduino pin, Servo VCC → external 5V–6V supply, Servo GND �
 | Angle inverted | Swap SERVO_MIN and SERVO_MAX for that joint |
 | Arduino resets | Power servos from separate supply |
 
-## 📄 License
+##  License
 
 MIT License
