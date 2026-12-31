@@ -64,6 +64,10 @@ Servo signal → Arduino pin, Servo VCC → external 5V–6V supply, Servo GND �
 5. Open Serial Monitor (115200 baud)
 6. Move the potentiometers — servos follow
 
+ ## 🎬 Demo Video
+
+[![Watch Demo](images/demo-thumbnail.png)](https://youtu.be/your-video-id)
+
 ##  Troubleshooting
 
 | Problem | Fix |
