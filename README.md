@@ -66,7 +66,7 @@ Servo signal → Arduino pin, Servo VCC → external 5V–6V supply, Servo GND �
 
  ## 🎬 Demo Video
 
-[![Watch Demo](images/demo-thumbnail.png)](https://youtu.be/your-video-id)
+[![Watch Demo](https://github.com/kishoredevaraj01/6-dof-robotic-arm/blob/main/doc/images.jpeg)](https://youtu.be/your-video-id)
 
 ##  Troubleshooting
 
